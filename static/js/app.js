@@ -1,0 +1,1 @@
+document.addEventListener('DOMContentLoaded',()=>{document.querySelectorAll('form').forEach(form=>{form.addEventListener('submit',()=>{const b=form.querySelector('button[type="submit"],button:not([type])');if(b&&!b.dataset.noLoading){b.dataset.noLoading='1';b.dataset.originalText=b.innerHTML;}})});});

@@ -1,0 +1,5 @@
+customer_ref,outstanding,collateral_value,loan_type,lender_type,purity
+GL-2001,200000,250000,consumption,NBFC,22
+GL-2002,240000,260000,consumption,Bank,22
+GL-2003,300000,400000,consumption,NBFC,20
+GL-2004,150000,190000,business,NBFC,22
